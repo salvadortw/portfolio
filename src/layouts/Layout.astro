@@ -1,0 +1,66 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link rel="icon" href="/favicon.png" />
+
+    <meta name="generator" content={Astro.generator} />
+
+    <title>Amaro Méndez | Portafolio</title>
+  </head>
+
+  <body class="px-8 sm:px-0">
+
+    <!-- Fondo Circuit Board -->
+    <div class="fixed inset-0 -z-10 bg-[#0f0f0f]">
+      <div
+        class="absolute inset-0 pointer-events-none"
+        style={{
+          backgroundImage: `
+            repeating-linear-gradient(
+              0deg,
+              rgba(0, 255, 0, 0.12) 0,
+              rgba(0, 255, 0, 0.12) 1px,
+              transparent 1px,
+              transparent 40px
+            ),
+            repeating-linear-gradient(
+              90deg,
+              rgba(0, 255, 0, 0.08) 0,
+              rgba(0, 255, 0, 0.08) 1px,
+              transparent 1px,
+              transparent 80px
+            ),
+            repeating-linear-gradient(
+              45deg,
+              rgba(255, 100, 0, 0.10) 0,
+              rgba(255, 100, 0, 0.10) 1px,
+              transparent 1px,
+              transparent 160px
+            )
+          `,
+          backgroundSize: "80px 80px, 160px 160px, 320px 320px",
+        }}
+      />
+    </div>
+
+    <!-- Contenido de la página -->
+    <main class="relative w-full max-w-none mx-auto px-0 py-5">
+      <div class="w-full max-w-225 mx-auto">
+        <slot />
+      </div>
+    </main>
+
+  </body>
+</html>
+
+<style>
+  body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+  }
+</style>

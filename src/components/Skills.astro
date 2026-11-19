@@ -1,0 +1,22 @@
+---
+import { technologies } from "../utils/data";
+import Badge from "./Badge.astro";
+---
+
+<section id="habilidades">
+  <h2
+    class="text-5xl mb-6 bg-linear-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent font-bold"
+  >
+    Habilidades
+  </h2>
+
+  <section>
+    <div class="flex flex-wrap gap-2">
+      {
+        technologies.map((tech) => (
+          <Badge name={tech.name} color={tech.color} />
+        ))
+      }
+    </div>
+  </section>
+</section>

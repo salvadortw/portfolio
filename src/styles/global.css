@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@import "@fontsource/geist-mono/400.css";
+@import "@fontsource/geist-mono/700.css";
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --font-sans:
+    "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    monospace;
+  --color: #e8e2d9;
+  --color-primary: #bbd686;
+}
+
+@layer base {
+  html {
+    color: var(--color);
+  }
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}

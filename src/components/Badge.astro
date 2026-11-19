@@ -1,0 +1,22 @@
+---
+interface Props {
+  name: string;
+  color: string;
+}
+
+const { name, color } = Astro.props;
+---
+
+<span
+  class="badge px-3 py-1 text-sm font-medium rounded-full border border-neutral-700 text-gray-300 transition-colors duration-300 cursor-default"
+  style={`--hover-color: ${color};`}
+>
+  {name}
+</span>
+
+<style>
+  .badge:hover {
+    border-color: var(--hover-color);
+    color: var(--hover-color);
+  }
+</style>

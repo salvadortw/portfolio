@@ -1,0 +1,32 @@
+---
+import { Icon } from "astro-icon/components";
+import { GITHUB_URL, LINKEDIN_URL } from "../utils/data";
+---
+
+<footer class="flex justify-between mt-20">
+  <div class="flex gap-1">
+    <span>Amaro Méndez </span>
+    <span class="text-primary">/</span>
+    <span class="text-white/60">Santiago, Chile</span>
+  </div>
+
+  <div class="flex gap-3 items-center">
+    <a href={GITHUB_URL} target="_blank" aria-label="Link a perfíl de Github">
+      <Icon name="github" size={20} />
+    </a>
+    <a
+      href={LINKEDIN_URL}
+      target="_blank"
+      aria-label="Link a perfíl de Linkedin"
+    >
+      <Icon name="linkedin" size={20} />
+    </a>
+    <a href="/cv.pdf" download="CV.pdf" class="text-lg">CV</a>
+  </div>
+</footer>
+
+<style>
+  a:hover {
+    color: var(--color-primary);
+  }
+</style>

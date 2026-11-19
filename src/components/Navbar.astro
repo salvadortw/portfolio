@@ -1,0 +1,76 @@
+<nav id="navbar" class="navbar">
+  <ul class="flex gap-6">
+    <li>
+      <a href="#inicio">inicio</a>
+    </li>
+    <li>
+      <a href="#proyectos">proyectos</a>
+    </li>
+    <li>
+      <a href="#habilidades">habilidades</a>
+    </li>
+  </ul>
+</nav>
+
+<style>
+  .navbar {
+    background-color: transparent;
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    box-sizing: border-box;
+    transition:
+      background-color 0.4s ease,
+      padding 0.4s ease,
+      border-radius 0.4s ease,
+      box-shadow 0.4s ease;
+  }
+
+  .navbar.scrolled {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(8px);
+    padding: 10px 30px;
+    border-radius: 9999px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    animation: slideDownCentred 0.4s ease;
+  }
+
+  @keyframes slideDownCentred {
+    from {
+      transform: translate(-50%, -150%);
+    }
+    to {
+      transform: translate(-50%, 0);
+    }
+  }
+
+  ul li {
+    color: var(--color);
+    font-size: 14px;
+    transition: all ease-in-out 3ms;
+  }
+
+  ul li:hover {
+    color: var(--color-primary);
+  }
+</style>
+
+<script>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (!navbar) return;
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
