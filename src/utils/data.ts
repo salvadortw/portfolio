@@ -1,7 +1,7 @@
 import type { Project, Tech } from "../types/types";
-import libraryImage from "../assets/images/projects/library.webp";
 import markdownImage from "../assets/images/projects/md-editor.webp";
-import minoaImage from "../assets/images/projects/notas-app.webp";
+import minoaImage from "../assets/images/projects/minoa.webp";
+import exlibraImage from "../assets/images/projects/exlibra.webp";
 
 export const technologies: Tech[] = [
   { id: 1, name: "React", color: "#61DBFB", icon: "react" },
@@ -22,13 +22,13 @@ export const technologies: Tech[] = [
 export const projects: Project[] = [
   {
     id: 1,
-    name: "Librería personal",
+    name: "ExLibra",
     description:
       "Plataforma para la gestión de hábitos de lectura y toma de notas. La aplicación permite digitalizar la experiencia de lectura combinando la sincronización en la nube, el análisis de archivos locales y el consumo de APIs externas.",
-    image: libraryImage,
-    stack: [technologies[0], technologies[6], technologies[7], technologies[9]],
-    repoUrl: "https://github.com/salvadortw/personal-library",
-    demoUrl: "https://private-personal-library.vercel.app/",
+    image: exlibraImage,
+    stack: [technologies[0], technologies[2], technologies[7], technologies[9]],
+    repoUrl: "https://github.com/salvadortw/exlibra",
+    demoUrl: "https://exlibrab.vercel.app/",
   },
   {
     id: 2,
@@ -52,10 +52,10 @@ export const projects: Project[] = [
       "Aplicación de notas personales y colaborativas en tiempo real.",
     image: minoaImage,
     stack: [technologies[4], technologies[7], technologies[2], technologies[9]],
-    repoUrl: "#",
+    repoUrl: "https://github.com/salvadortw/minoa",
     demoUrl: "#",
   },
 ];
 
 export const GITHUB_URL = "https://github.com/salvadortw";
-export const LINKEDIN_URL = "https://github.com/salvadortw";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/amaro-mendez-arenas/";
