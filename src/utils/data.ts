@@ -21,6 +21,16 @@ export const technologies: Tech[] = [
 
 export const projects: Project[] = [
   {
+    id: 3,
+    name: "Minoa",
+    description:
+      "Organiza tus ideas sin distracciones: notas, etiquetas, favoritos, archivo y papelera en una interfaz limpia y adaptable a cualquier dispositivo.",
+    image: minoaImage,
+    stack: [technologies[4], technologies[7], technologies[2], technologies[9]],
+    repoUrl: "https://github.com/salvadortw/minoa",
+    demoUrl: "https://minoa-xi.vercel.app/",
+  },
+  {
     id: 1,
     name: "ExLibra",
     description:
@@ -44,16 +54,6 @@ export const projects: Project[] = [
     ],
     repoUrl: "https://github.com/salvadortw/editor-md",
     demoUrl: "https://md-editor-lyart.vercel.app/",
-  },
-  {
-    id: 3,
-    name: "Minoa",
-    description:
-      "Aplicación de notas personales y colaborativas en tiempo real.",
-    image: minoaImage,
-    stack: [technologies[4], technologies[7], technologies[2], technologies[9]],
-    repoUrl: "https://github.com/salvadortw/minoa",
-    demoUrl: "#",
   },
 ];
 
